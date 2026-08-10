@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YumYard by Betty — Taste the Comfort of Home</title>
+<meta name="description" content="Home-cooked Ghanaian daily specials in Accra. Pre-order via WhatsApp for pickup or delivery.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Alex+Brush&family=Kalam:wght@400;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- Menu data lives in a Google Sheet, see SETUP.md and config.js -->
+<script src="config.js"></script>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__mark">
+      <span class="nav__mark-icon">🧑‍🍳</span>
+      <span class="nav__mark-text">YumYard</span>
+    </a>
+    <nav class="nav__links">
+      <a href="#weekly">This Week</a>
+      <a href="#favourites">Favourites</a>
+      <a href="#story">Our Story</a>
+      <a href="#order">Order</a>
+    </nav>
+    <a href="https://wa.me/233242587913" class="nav__cta" target="_blank" rel="noopener">Order on WhatsApp</a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero__texture" aria-hidden="true"></div>
+  <div class="hero__inner">
+    <div class="hero__seal">
+      <span class="hero__seal-icon">🧑‍🍳</span>
+      <span class="hero__seal-ring">YYB — EST. 2020</span>
+    </div>
+    <h1 class="hero__wordmark">YumYard</h1>
+    <p class="hero__by">by Betty</p>
+    <p class="hero__tagline">&ldquo;Taste the comfort of home.&rdquo;</p>
+    <p class="hero__sub">Freshly cooked Ghanaian classics, made the way your mother makes them &mdash; jollof, fufu, banku, palava sauce &mdash; pre-ordered on WhatsApp, ready for pickup or delivery around Accra.</p>
+    <div class="hero__actions">
+      <a href="https://wa.me/233242587913" class="btn btn--primary" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.44.79 3.06 1.2 4.72 1.2h.02c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.02c-.24.68-1.4 1.32-1.93 1.4-.5.08-1.11.11-1.8-.11-.42-.13-.95-.31-1.64-.6-2.88-1.24-4.76-4.15-4.9-4.34-.14-.19-1.17-1.56-1.17-2.98s.74-2.11 1-2.4c.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.17.01.41-.07.64.49.24.58.81 2 .88 2.14.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.68-.17 1.36z"/></svg>
+        Order on WhatsApp
+      </a>
+      <a href="#weekly" class="btn btn--ghost">See this week&rsquo;s menu</a>
+    </div>
+    <p class="hero__meta">📍 Twum Abeka Street, Accra, Ghana &nbsp;·&nbsp; 🛵 Pickup &amp; Delivery Available</p>
+  </div>
+</section>
+
+<!-- ============ STORY STRIP ============ -->
+<section class="story" id="story">
+  <div class="story__inner">
+    <p class="story__eyebrow">Good food, warm hearts</p>
+    <p class="story__quote">Since 2020, Betty has been cooking party-style jollof, fresh fufu and rich palava sauce out of her Accra kitchen &mdash; one WhatsApp order at a time. No walk-in restaurant, no menu overload. Just a short, honest list of what&rsquo;s cooking today, made fresh and packed with pride.</p>
+  </div>
+</section>
+
+<!-- ============ WEEKLY SPECIALS (sticky notes) ============ -->
+<section class="weekly" id="weekly">
+  <div class="weekly__inner">
+    <p class="section__eyebrow">Pinned to the kitchen board</p>
+    <h2 class="section__title">This Week&rsquo;s Specials</h2>
+    <p class="section__sub">A different comfort-food special each day &mdash; pre-order the evening before via WhatsApp so it&rsquo;s ready when you want it.</p>
+
+    <div class="notes">
+
+      <article class="note note--mon">
+        <span class="note__tape"></span>
+        <h3 class="note__day">Monday</h3>
+        <p class="note__label">Palava Sauce Trio</p>
+        <ul class="note__list">
+          <li><span>Palava Sauce + Plantain</span><b>GH₵70</b></li>
+          <li><span>Palava Sauce + Yam</span><b>GH₵70</b></li>
+          <li><span>Palava Sauce + Rice</span><b>GH₵70</b></li>
+        </ul>
+        <p class="note__desc">Rich spinach-based stew, served with your pick of ripe fried plantain, boiled yam or steamed rice.</p>
+      </article>
+
+      <article class="note note--tue">
+        <span class="note__tape"></span>
+        <h3 class="note__day">Tuesday</h3>
+        <p class="note__label">Jollof, Turkey &amp; Angwamo</p>
+        <ul class="note__list">
+          <li><span>Jollof Rice + Turkey</span><b>GH₵60</b></li>
+          <li><span>Rice + Palava Sauce</span><b>GH₵60</b></li>
+          <li><span>Plantain/Yam + Palava Sauce</span><b>GH₵70</b></li>
+          <li><span>Angwamo Loaded</span><b>GH₵70</b></li>
+          <li><span>Spaghetti Assorted</span><b>Ask price</b></li>
+        </ul>
+        <p class="note__desc">Party-style jollof with tender slow-cooked turkey, plus loaded angwamo and home-style seasoned spaghetti.</p>
+      </article>
+
+      <article class="note note--thu">
+        <span class="note__tape"></span>
+        <h3 class="note__day">Thursday</h3>
+        <p class="note__label">Banku &amp; Okro Stew</p>
+        <ul class="note__list">
+          <li><span>Banku + Okro Stew</span><b>GH₵70</b></li>
+        </ul>
+        <p class="note__desc">Freshly made banku with a rich okro stew &mdash; comfort in a bowl.</p>
+      </article>
+
+      <article class="note note--fri">
+        <span class="note__tape"></span>
+        <h3 class="note__day">Friday</h3>
+        <p class="note__label">Fufu Duo</p>
+        <ul class="note__list">
+          <li><span>Fufu + Chicken Soup</span><b>GH₵80</b></li>
+          <li><span>Fufu + Tilapia Soup</span><b>GH₵80</b></li>
+        </ul>
+        <p class="note__desc">Freshly pounded fufu with a fragrant light chicken soup, or whole tilapia in a rich light soup. End your week right.</p>
+      </article>
+
+      <article class="note note--soon">
+        <span class="note__tape"></span>
+        <h3 class="note__day">Wed · Sat · Sun</h3>
+        <p class="note__label">Check WhatsApp Status</p>
+        <p class="note__desc">Betty posts the day&rsquo;s special on WhatsApp status and TikTok &mdash; message us to hear what&rsquo;s cooking.</p>
+      </article>
+
+    </div>
+    <p class="weekly__note">Prices and dishes can change week to week &mdash; always confirm the day&rsquo;s menu on WhatsApp before ordering.</p>
+  </div>
+</section>
+
+<!-- ============ EVERYDAY FAVOURITES ============ -->
+<section class="favourites" id="favourites">
+  <div class="favourites__inner">
+    <p class="section__eyebrow section__eyebrow--light">🇬🇭 Local Favourites</p>
+    <h2 class="section__title section__title--light">Every Day on the Menu</h2>
+    <p class="section__sub section__sub--light">Alongside the daily special, these two are always available.</p>
+
+    <div class="dishes">
+      <article class="dish">
+        <div class="dish__plate" aria-hidden="true">🍗</div>
+        <h3 class="dish__name">Jollof Rice &amp; Chicken</h3>
+        <p class="dish__desc">Party-style Ghanaian jollof, slow-cooked in a rich tomato base. Served with fried chicken and coleslaw.</p>
+        <p class="dish__price">GH₵80</p>
+      </article>
+      <article class="dish">
+        <div class="dish__plate" aria-hidden="true">🐟</div>
+        <h3 class="dish__name">Banku &amp; Tilapia</h3>
+        <p class="dish__desc">Fermented corn and cassava dough, served with a whole grilled tilapia and garden egg.</p>
+        <p class="dish__price">GH₵95</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PACKAGING / GALLERY STRIP ============ -->
+<section class="packaging">
+  <div class="packaging__inner">
+    <div class="packaging__bag" aria-hidden="true">
+      <div class="packaging__bag-shape">
+        <span class="packaging__bag-note">order<br>note ✓</span>
+        <span class="packaging__bag-seal">🧑‍🍳<br>YumYard</span>
+      </div>
+    </div>
+    <div class="packaging__text">
+      <p class="section__eyebrow">Packed with pride</p>
+      <h2 class="section__title">Every Order Leaves in Its Own Kraft Bag</h2>
+      <p class="section__sub">Each meal is packed fresh, sealed and tagged with your order note before it heads out for pickup or delivery &mdash; so what arrives is exactly what you ordered.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ORDER / CONTACT ============ -->
+<section class="order" id="order">
+  <div class="order__inner">
+    <p class="section__eyebrow section__eyebrow--light">How to Order</p>
+    <h2 class="section__title section__title--light">Pre-order via WhatsApp</h2>
+    <p class="section__sub section__sub--light">Message us the dish, quantity and whether you&rsquo;d like pickup or delivery. Order the evening before for next-day specials where possible.</p>
+
+    <a href="https://wa.me/233242587913" class="btn btn--whatsapp" target="_blank" rel="noopener">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.44.79 3.06 1.2 4.72 1.2h.02c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.02c-.24.68-1.4 1.32-1.93 1.4-.5.08-1.11.11-1.8-.11-.42-.13-.95-.31-1.64-.6-2.88-1.24-4.76-4.15-4.9-4.34-.14-.19-1.17-1.56-1.17-2.98s.74-2.11 1-2.4c.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.17.01.41-.07.64.49.24.58.81 2 .88 2.14.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.68-.17 1.36z"/></svg>
+      0242 587 913
+    </a>
+
+    <div class="order__badges">
+      <span class="badge">🛵 Pickup Available</span>
+      <span class="badge">🚚 Delivery Available</span>
+      <span class="badge">📍 Twum Abeka Street, Accra</span>
+    </div>
+
+    <div class="order__socials">
+      <a href="#" aria-label="Facebook">Facebook</a>
+      <span class="dot">·</span>
+      <a href="#" aria-label="Instagram">Instagram</a>
+      <span class="dot">·</span>
+      <a href="#" aria-label="TikTok">TikTok</a>
+      <span class="order__handle">@yumyard.by.betty</span>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>🧑‍🍳 YumYard by Betty &mdash; Est. 2020, Accra, Ghana</p>
+  <p class="footer__tag">&ldquo;Taste the comfort of home.&rdquo;</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
