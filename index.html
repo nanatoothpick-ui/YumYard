@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YumYard by Betty — Home-style Ghanaian food in Accra</title>
+<meta name="description" content="Freshly cooked Ghanaian classics with a continental touch. Weekly specials, pre-order on WhatsApp, pickup and delivery in Accra.">
+<meta name="theme-color" content="#14271d">
+
+<!-- Lets CSS know JavaScript is running (used for the fade-in effects) -->
+<script>document.documentElement.classList.add('js');</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Karla:wght@400;500;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Settings (config.js) and the built-in starter menu (default-menu.js) -->
+<script src="config.js"></script>
+<script src="default-menu.js"></script>
+</head>
+<body>
+
+<!-- Icons used across the page -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5a9.5 9.5 0 0 0-8.1 14.4L2.5 21.5l4.7-1.3A9.5 9.5 0 1 0 12 2.5Zm4.9 13.3c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.4.1.2.1.7-.1 1.3Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1Z"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="site-header">
+  <div class="wrap header__row">
+    <a href="#top" class="brand" aria-label="YumYard by Betty — home">
+      <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="22" fill="#1f3a2b" stroke="#e2b45a" stroke-width="2"/>
+        <g fill="#f8f1e2">
+          <circle cx="18" cy="21" r="5"/><circle cx="24" cy="18" r="6"/><circle cx="30" cy="21" r="5"/>
+          <rect x="15" y="22" width="18" height="9"/><rect x="15" y="32.5" width="18" height="4" rx="1"/>
+        </g>
+      </svg>
+      <span class="brand__text"><span class="brand__name">YumYard</span><span class="brand__by">by Betty</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#specials" data-specials-link hidden>Specials</a>
+      <a href="#how">How to order</a>
+      <a href="#visit">Find us</a>
+    </nav>
+    <a class="btn btn--primary btn--sm header__cta" data-wa href="#"><svg class="icon"><use href="#i-chat"/></svg>Order</a>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow">Home-style cooking &middot; Accra, Ghana</p>
+      <h1>Taste the <em>comfort</em> of home.</h1>
+      <p class="hero__sub">Freshly cooked Ghanaian classics with a continental touch &mdash; made daily, ready for pickup or delivered to your door.</p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" data-wa href="#"><svg class="icon"><use href="#i-chat"/></svg>Order on WhatsApp</a>
+        <a class="btn btn--ghost" href="#menu">See the week&rsquo;s menu</a>
+      </div>
+      <a id="special-banner" class="special-banner" href="#specials" hidden></a>
+      <ul class="hero__points">
+        <li>Freshly made</li>
+        <li>Pickup &amp; delivery</li>
+        <li>Pre-order on WhatsApp</li>
+      </ul>
+    </div>
+
+    <!-- "Today at YumYard" — fills itself from the live menu -->
+    <aside class="today" aria-live="polite">
+      <span class="today__tape" aria-hidden="true"></span>
+      <p class="today__eyebrow" id="today-eyebrow">Today</p>
+      <h2 class="today__title" id="today-title">&nbsp;</h2>
+      <p class="today__note" id="today-note"></p>
+      <ul class="dishes" id="today-dishes"></ul>
+    </aside>
+  </div>
+</section>
+
+<!-- Scrolling ribbon of dish names (built from the menu) -->
+<div class="ticker" id="ticker" aria-hidden="true" hidden>
+  <div class="ticker__track" id="ticker-track"></div>
+</div>
+
+<!-- ============ WEEKLY MENU ============ -->
+<section class="section menu" id="menu">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <p class="eyebrow eyebrow--dark">The week at YumYard</p>
+      <h2>Pick a day, pick a plate.</h2>
+      <p class="section__lead">Tap any day to see what&rsquo;s cooking. Prices in Ghana Cedis (GH&cent;). Pre-order the day before for the best chance of your favourite.</p>
+    </div>
+    <div class="day-tabs" id="day-tabs" role="tablist" aria-label="Days of the week"></div>
+    <div class="day-panel reveal" id="day-panel" role="tabpanel"></div>
+  </div>
+</section>
+
+<!-- ============ SPECIALS (only shows when one is scheduled) ============ -->
+<section class="section specials" id="specials" hidden>
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow">Limited time</p>
+      <h2>Special days</h2>
+      <p class="section__lead">One-off menus for particular days. Order early &mdash; these don&rsquo;t come around often.</p>
+    </div>
+    <div class="special-grid" id="special-grid"></div>
+  </div>
+</section>
+
+<!-- ============ HOW TO ORDER ============ -->
+<section class="section how" id="how">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <p class="eyebrow eyebrow--dark">How to order</p>
+      <h2>Three steps to a home-cooked meal.</h2>
+    </div>
+    <ol class="steps">
+      <li class="step reveal"><span class="step__num">1</span><h3>Message us on WhatsApp</h3><p>Tap any <strong>Order</strong> button &mdash; your message is already written for you.</p></li>
+      <li class="step reveal"><span class="step__num">2</span><h3>Confirm your plate</h3><p>Tell us how many portions, and whether it&rsquo;s pickup or delivery.</p></li>
+      <li class="step reveal"><span class="step__num">3</span><h3>Pick up or relax</h3><p>Collect it fresh, or we&rsquo;ll bring it to you. Pay as agreed on WhatsApp.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="wrap about__grid">
+    <div class="about__quote reveal">
+      <p class="about__mark" aria-hidden="true">&ldquo;</p>
+      <blockquote>Good food, warm hearts, and a taste of home.</blockquote>
+      <p class="about__who">&mdash; Betty, YumYard</p>
+    </div>
+    <ul class="values reveal">
+      <li><h3>Cooked fresh</h3><p>Every pot is started for the day it&rsquo;s served. No shortcuts.</p></li>
+      <li><h3>Rooted in tradition</h3><p>Palava, banku, fufu, jollof &mdash; Ghanaian recipes done the way home does them.</p></li>
+      <li><h3>A continental touch</h3><p>Now and then, something familiar with a twist, like loaded spaghetti.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ VISIT / CONTACT ============ -->
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="section__head section__head--light reveal">
+      <p class="eyebrow">Find us</p>
+      <h2>Come by, call, or message.</h2>
+    </div>
+    <div class="visit__grid">
+      <div class="visit__card reveal">
+        <svg class="icon icon--lg"><use href="#i-pin"/></svg>
+        <h3>Where</h3>
+        <p data-address>Accra, Ghana</p>
+        <p class="muted">Pickup &amp; delivery available</p>
+      </div>
+      <div class="visit__card reveal">
+        <svg class="icon icon--lg"><use href="#i-phone"/></svg>
+        <h3>Call / WhatsApp</h3>
+        <p><a data-phone href="#">&nbsp;</a></p>
+        <p class="muted">Pre-order before the day you want it</p>
+      </div>
+      <div class="visit__card reveal">
+        <svg class="icon icon--lg"><use href="#i-chat"/></svg>
+        <h3>Order now</h3>
+        <p><a class="btn btn--primary btn--sm" data-wa href="#">Chat on WhatsApp</a></p>
+        <ul class="socials">
+          <li><a data-social="instagram" href="#" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a data-social="tiktok" href="#" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a data-social="facebook" href="#" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap footer__row">
+    <p class="footer__brand"><span>YumYard</span> by Betty</p>
+    <p class="footer__tag">&ldquo;Taste the comfort of home.&rdquo;</p>
+    <p class="footer__copy">&copy; <span id="year"></span> YumYard by Betty &middot; Accra, Ghana</p>
+  </div>
+</footer>
+
+<!-- Mobile-only sticky order bar -->
+<div class="order-bar">
+  <a class="btn btn--primary btn--block" data-wa href="#"><svg class="icon"><use href="#i-chat"/></svg>Order on WhatsApp</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
