@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>YumYard by Betty — Home-style Ghanaian food in Accra</title>
+<meta name="description" content="Freshly cooked Ghanaian classics with a continental touch. Message Betty on WhatsApp to see what's cooking today. Pickup and delivery in Accra.">
+<meta name="theme-color" content="#14271d">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Karla:wght@400;500;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+</head>
+<body>
+
+<!-- Icons used across the page -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5a9.5 9.5 0 0 0-8.1 14.4L2.5 21.5l4.7-1.3A9.5 9.5 0 1 0 12 2.5Zm4.9 13.3c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.4.1.2.1.7-.1 1.3Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1Z"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m9 5 7 7-7 7"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="site-header">
+  <div class="wrap header__row">
+    <a href="#welcome" class="brand" data-goto="0" aria-label="YumYard by Betty — back to the cover">
+      <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="22" fill="#1f3a2b" stroke="#e2b45a" stroke-width="2"/>
+        <g fill="#f8f1e2">
+          <circle cx="18" cy="21" r="5"/><circle cx="24" cy="18" r="6"/><circle cx="30" cy="21" r="5"/>
+          <rect x="15" y="22" width="18" height="9"/><rect x="15" y="32.5" width="18" height="4" rx="1"/>
+        </g>
+      </svg>
+      <span class="brand__text"><span class="brand__name">YumYard</span><span class="brand__by">by Betty</span></span>
+    </a>
+    <a class="btn btn--primary btn--sm" data-wa="Hi Betty! What's on the menu today?" href="#"><svg class="icon"><use href="#i-chat"/></svg>Order</a>
+  </div>
+</header>
+
+<!-- =========================================================
+     THE BOOK
+     Each <section class="page"> is one page of the book.
+     To add, remove or reorder a page, just add/remove a section
+     (keep the same inner structure). The page-turn effect and
+     the page dots adjust automatically.
+     ========================================================= -->
+<main class="book" id="book">
+
+  <!-- ---------- COVER ---------- -->
+  <section class="page page--cover" id="welcome" data-title="Welcome">
+    <div class="page__scroll"><div class="page__inner"><div class="wrap cover">
+      <div class="cover__copy">
+        <p class="eyebrow">Home-style cooking &middot; Accra, Ghana</p>
+        <h1>Taste the <em>comfort</em> of home.</h1>
+        <p class="cover__sub">Freshly cooked Ghanaian classics with a continental touch &mdash; ready for pickup or delivered to your door.</p>
+        <div class="cover__cta">
+          <a class="btn btn--primary" data-wa="Hi Betty! What's on the menu today?" href="#"><svg class="icon"><use href="#i-chat"/></svg>What&rsquo;s cooking today?</a>
+          <a class="btn btn--ghost" href="#pot" data-goto="1">See what we cook</a>
+        </div>
+        <ul class="cover__points">
+          <li>Freshly made</li>
+          <li>Pickup &amp; delivery</li>
+          <li>Pre-order on WhatsApp</li>
+        </ul>
+        <p class="cover__hint book-only" aria-hidden="true"><span>Scroll to turn the page</span><svg class="icon"><use href="#i-chev"/></svg></p>
+      </div>
+      <!-- Round stamp, echoing the YumYard logo -->
+      <div class="stamp" aria-hidden="true">
+        <div class="stamp__ring">
+          <svg class="stamp__hat" viewBox="0 0 48 48">
+            <g fill="#f8f1e2"><circle cx="18" cy="21" r="5"/><circle cx="24" cy="18" r="6"/><circle cx="30" cy="21" r="5"/><rect x="15" y="22" width="18" height="9"/><rect x="15" y="32.5" width="18" height="4" rx="1"/></g>
+          </svg>
+          <span class="stamp__name">YumYard</span>
+          <span class="stamp__by">by Betty</span>
+          <span class="stamp__rule"></span>
+          <span class="stamp__tag">&ldquo;Taste the comfort of home.&rdquo;</span>
+        </div>
+      </div>
+    </div></div></div>
+  </section>
+
+  <!-- =========================================================
+       MENU PAGES (sections 01-05)
+       To change a dish: edit its name, description or price below.
+       To add a dish: copy a whole <li class="dish"> ... </li> block.
+       To remove a dish: delete its whole <li> block.
+       Photos live in the images/ folder (square, about 560 x 560).
+       ========================================================= -->
+
+  <!-- ---------- SECTION 01: LOCAL FAVOURITES ---------- -->
+  <section class="page page--menu" id="local" data-title="Local favourites">
+    <div class="page__scroll"><div class="page__inner"><div class="wrap">
+      <div class="menu-head">
+        <p class="eyebrow eyebrow--dark">Section 01</p>
+        <h2>Local favourites.</h2>
+        <p class="menu-head__lead">Ghanaian classics, cooked the way home does them.</p>
+      </div>
+      <ul class="dish-grid">
+        <li class="dish">
+          <div class="dish__photo"><img src="images/waakye-special.webp" alt="Waakye Special" width="560" height="560" loading="lazy" decoding="async"><span class="dish__badge">Chef&#x27;s pick</span></div>
+          <div class="dish__body">
+            <h3 class="dish__name">Waakye Special</h3>
+            <p class="dish__desc">Rice &amp; beans cooked with dried sorghum leaves, served with spaghetti, salad, wele, boiled egg &amp; your choice of protein.</p>
+            <p class="dish__foot"><span class="dish__price">GH&#8373;85</span><a class="dish__order" data-wa="Hi Betty! Is the Waakye Special (GH₵85) available today? I&#x27;d like to order." href="#">Order</a></p>
+          </div>
+        </li>
+        <li class="dish">
+          <div class="dish__photo"><img src="images/jollof-rice-chicken.webp" alt="Jollof Rice &amp; Chicken" width="560" height="560" loading="lazy" decoding="async"></div>
+          <div class="dish__body">
+            <h3 class="dish__name">Jollof Rice &amp; Chicken</h3>
+            <p class="dish__desc">Party-style Ghanaian jollof, slow-cooked in a rich tomato base. Served with fried chicken &amp; coleslaw.</p>
+            <p class="dish__foot"><span class="dish__price">GH&#8373;80</span><a class="dish__order" data-wa="Hi Betty! Is the Jollof Rice &amp; Chicken (GH₵80) available today? I&#x27;d like to order." href="#">Order</a></p>
+          </div>
+        </li>
+        <li class="dish">
+          <div class="dish__photo"><img src="images/banku-tilapia.webp" alt="Banku &amp; Tilapia" width="560" height="560" loading="lazy" decoding="async"></div>
+          <div class="dish__body">
+            <h3 class="dish__name">Banku &amp; Tilapia</h3>
+            <p class="dish__desc">Fermented corn &amp; cassava dough served with whole grilled tilapia and garden egg.</p>
+            <p class="dish__foot"><span class="dish__price">GH&#8373;95</span><a class="dish__order" data-wa="Hi Betty! Is the Banku &amp; Tilapia (GH₵95) available today? I&#x27;d like to order." href="#">Order</a></p>
+          </div>
+        </li>
+        <li class="dish">
+          <div class="dish__photo"><img src="images/kenkey-fried-fish.webp" alt="Kenkey &amp; Fried Fish" width="560" height="560" loading="lazy" decoding="async"></div>
+          <div class="dish__body">
+            <h3 class="dish__name">Kenkey &amp; Fried Fish</h3>
+            <p class="dish__desc">Ga-style fermented corn kenkey with crispy fried fish, shito &amp; fresh pepper sauce.</p>
+            <p class="dish__foot"><span class="dish__price">GH&#8373;70</span><a class="dish__order" data-wa="Hi Betty! Is the Kenkey &amp; Fried Fish (GH₵70) available today? I&#x27;d like to order." href="#">Order</a></p>
+          </div>
+        </li>
+      </ul>
+    </div></div></div>
+  </section>
+
+  <!-- ---------- SECTION 02: SOUP GOOD ---------- -->
+  <section class="page page--menu page--menu-b" id="soups" data-title="Soup good">
+    <div class="page__scroll"><div class="page__inner"><div class="wrap">
+      <div class="menu-head">
+        <p class="eyebrow eyebrow--dark">Section 02</p>
+        <h2>Soup good.</h2>
+        <p class="menu-head__lead">Slow-cooked soups, served with soft fufu or omo tuo.</p>
+      </div>
+      <ul class="dish-grid dish-grid--3">
+        <li class="dish">
+          <div class="dish__photo dish__photo--duo"><img class="duo-a" src="images/fufu-goat.webp" alt="Fufu with goat light soup" width="560" height="560" loading="lazy" decoding="async"><img class="duo-b" src="images/fufu-tilapia.webp" alt="Fufu with tilapia light soup" width="560" height="560" loading="lazy" decoding="async"></div>
+          <div class="dish__body">
+            <h3 class="dish__name">Fufu with Goat / Tilapia Light Soup</h3>
+            <p class="dish__desc">Freshly pounded fufu in a fragrant, slow-cooked light soup. Choose tender goat meat or whole tilapia.</p>
+            <p class="dish__foot"><span class="dish__price">GH&#8373;90</span><a class="dish__order" data-wa="Hi Betty! Is the Fufu with Goat / Tilapia Light Soup (GH₵90) available today? I&#x27;d like to order." href="#">Order</a></p>
+          </div>
+        </li>
+        <li class="dish">
+          <div class="dish__photo"><img src="images/omo-tuo-groundnut-soup.webp" alt="Omo Tuo &amp; Groundnut Soup" width="560" height="560" loading="lazy" decoding="async"></div>
+          <div class="dish__body">
+            <h3 class="dish__name">Omo Tuo &amp; Groundnut Soup</h3>
+            <p class="dish__desc">Soft rice balls in rich, creamy groundnut soup with assorted meat. Northern Ghana comfort in a bowl.</p>
+            <p class="dish__foot"><span class="dish__price">GH&#8373;85</span><a class="dish__order" data-wa="Hi Betty! Is the Omo Tuo &amp; Groundnut Soup (GH₵85) available today? I&#x27;d like to order." href="#">Order</a></p>
+          </div>
+        </li>
+        <li class="dish">
+          <div class="dish__photo"><img src="images/fufu-palm-nut-soup.webp" alt="Fufu &amp; Palm Nut Soup" width="560" height="560" loading="lazy" decoding="async"></div>
+          <div class="dish__body">
+            <h3 class="dish__name">Fufu &amp; Palm Nut Soup</h3>
+            <p class="dish__desc">Classic pounded fufu in deeply rich palm nut soup, cooked with assorted fish &amp; meat.</p>
+            <p class="dish__foot"><span class="dish__price">GH&#8373;90</span><a class="dish__order" data-wa="Hi Betty! Is the Fufu &amp; Palm Nut Soup (GH₵90) available today? I&#x27;d like to order." href="#">Order</a></p>
+          </div>
+        </li>
+      </ul>
+    </div></div></div>
+  </section>
+
+  <!-- ---------- SECTION 03: CONTINENTAL DISHES ---------- -->
+  <section class="page page--menu" id="continental" data-title="Continental dishes">
+    <div class="page__scroll"><div class="page__inner"><div class="wrap">
+      <div class="menu-head">
+        <p class="eyebrow eyebrow--dark">Section 03</p>
+        <h2>Continental dishes.</h2>
+        <p class="menu-head__lead">Familiar favourites, cooked with Betty&#x27;s touch.</p>
+      </div>
+      <ul class="dish-grid">
+        <li class="dish">
+          <div class="dish__photo"><img src="images/grilled-chicken-fries.webp" alt="Grilled Chicken &amp; Fries" width="560" height="560" loading="lazy" decoding="async"><span class="dish__badge">Popular</span></div>
+          <div class="dish__body">
+            <h3 class="dish__name">Grilled Chicken &amp; Fries</h3>
+            <p class="dish__desc">Herb-marinated grilled chicken breast with crispy seasoned fries and a side salad with honey-mustard dressing.</p>
+            <p class="dish__foot"><span class="dish__price">GH&#8373;95</span><a class="dish__order" data-wa="Hi Betty! Is the Grilled Chicken &amp; Fries (GH₵95) available today? I&#x27;d like to order." href="#">Order</a></p>
+          </div>
+        </li>
+        <li class="dish">
+          <div class="dish__photo"><img src="images/spaghetti.webp" alt="Spaghetti" width="560" height="560" loading="lazy" decoding="async"></div>
+          <div class="dish__body">
+            <h3 class="dish__name">Spaghetti</h3>
+            <p class="dish__desc">Classic al dente spaghetti in a slow-simmered beef &amp; tomato ragù, topped with parmesan-style cheese.</p>
+            <p class="dish__foot"><span class="dish__price">GH&#8373;80</span><a class="dish__order" data-wa="Hi Betty! Is the Spaghetti (GH₵80) available today? I&#x27;d like to order." href="#">Order</a></p>
+          </div>
+        </li>
+        <li class="dish">
+          <div class="dish__photo"><img src="images/fried-rice-chicken.webp" alt="Fried Rice &amp; Chicken" width="560" height="560" loading="lazy" decoding="async"></div>
+          <div class="dish__body">
+            <h3 class="dish__name">Fried Rice &amp; Chicken</h3>
+            <p class="dish__desc">Egg-fried rice with mixed vegetables, spring onion &amp; soy glaze. Served with crispy fried chicken.</p>
+            <p class="dish__foot"><span class="dish__price">GH&#8373;75</span><a class="dish__order" data-wa="Hi Betty! Is the Fried Rice &amp; Chicken (GH₵75) available today? I&#x27;d like to order." href="#">Order</a></p>
+          </div>
+        </li>
+        <li class="dish">
+          <div class="dish__photo"><img src="images/chicken-stir-fry-rice.webp" alt="Chicken Stir Fry &amp; Rice" width="560" height="560" loading="lazy" decoding="async"></div>
+          <div class="dish__body">
+            <h3 class="dish__name">Chicken Stir Fry &amp; Rice</h3>
+            <p class="dish__desc">Tender chicken strips, mixed peppers &amp; vegetables tossed in a savoury stir-fry sauce over steamed rice.</p>
+            <p class="dish__foot"><span class="dish__price">GH&#8373;80</span><a class="dish__order" data-wa="Hi Betty! Is the Chicken Stir Fry &amp; Rice (GH₵80) available today? I&#x27;d like to order." href="#">Order</a></p>
+          </div>
+        </li>
+      </ul>
+    </div></div></div>
+  </section>
+
+  <!-- ---------- SECTION 04: CHOPS & SIDES ---------- -->
+  <section class="page page--menu page--menu-b" id="chops" data-title="Chops &amp; sides">
+    <div class="page__scroll"><div class="page__inner"><div class="wrap">
+      <div class="menu-head">
+        <p class="eyebrow eyebrow--dark">Section 04</p>
+        <h2>Chops &amp; sides.</h2>
+        <p class="menu-head__lead">Crispy, golden and made to share.</p>
+      </div>
+      <ul class="dish-grid dish-grid--2">
+        <li class="dish">
+          <div class="dish__photo"><img src="images/fried-yam-pepper-sauce.webp" alt="Fried Yam Pepper Sauce" width="560" height="560" loading="lazy" decoding="async"></div>
+          <div class="dish__body">
+            <h3 class="dish__name">Fried Yam Pepper Sauce</h3>
+            <p class="dish__desc">Golden crispy yam slices served with homemade pepper sauce or shito.</p>
+            <p class="dish__foot"><span class="dish__price">GH&#8373;40</span><a class="dish__order" data-wa="Hi Betty! Is the Fried Yam Pepper Sauce (GH₵40) available today? I&#x27;d like to order." href="#">Order</a></p>
+          </div>
+        </li>
+        <li class="dish">
+          <div class="dish__photo"><img src="images/chicken-wings.webp" alt="Chicken Wings (6 pcs)" width="560" height="560" loading="lazy" decoding="async"></div>
+          <div class="dish__body">
+            <h3 class="dish__name">Chicken Wings (6 pcs)</h3>
+            <p class="dish__desc">Fried-to-order wings in your choice of sauce: spicy, BBQ, or honey garlic.</p>
+            <p class="dish__foot"><span class="dish__price">GH&#8373;60</span><a class="dish__order" data-wa="Hi Betty! Is the Chicken Wings (6 pcs) (GH₵60) available today? I&#x27;d like to order." href="#">Order</a></p>
+          </div>
+        </li>
+      </ul>
+    </div></div></div>
+  </section>
+
+  <!-- ---------- SECTION 05: DRINKS & REFRESHMENTS ---------- -->
+  <section class="page page--menu" id="drinks" data-title="Drinks &amp; refreshments">
+    <div class="page__scroll"><div class="page__inner"><div class="wrap">
+      <div class="menu-head">
+        <p class="eyebrow eyebrow--dark">Section 05</p>
+        <h2>Drinks &amp; refreshments.</h2>
+        <p class="menu-head__lead">Cold, fresh and the perfect partner for any plate.</p>
+      </div>
+      <ul class="dish-grid dish-grid--3">
+        <li class="dish">
+          <div class="dish__photo"><img src="images/sobolo.webp" alt="Sobolo" width="560" height="560" loading="lazy" decoding="async"></div>
+          <div class="dish__body">
+            <h3 class="dish__name">Sobolo</h3>
+            <p class="dish__desc">Hibiscus, ginger &amp; spice.</p>
+            <p class="dish__foot"><span class="dish__price">GH&#8373;15</span><a class="dish__order" data-wa="Hi Betty! Is the Sobolo (GH₵15) available today? I&#x27;d like to order." href="#">Order</a></p>
+          </div>
+        </li>
+        <li class="dish">
+          <div class="dish__photo"><img src="images/pineapple-juice.webp" alt="Fresh Pineapple Juice" width="560" height="560" loading="lazy" decoding="async"></div>
+          <div class="dish__body">
+            <h3 class="dish__name">Fresh Pineapple Juice</h3>
+            <p class="dish__desc">100% fresh pressed.</p>
+            <p class="dish__foot"><span class="dish__price">GH&#8373;20</span><a class="dish__order" data-wa="Hi Betty! Is the Fresh Pineapple Juice (GH₵20) available today? I&#x27;d like to order." href="#">Order</a></p>
+          </div>
+        </li>
+        <li class="dish">
+          <div class="dish__photo"><img src="images/mashed-kenkey.webp" alt="Mashed Kenkey" width="560" height="560" loading="lazy" decoding="async"></div>
+          <div class="dish__body">
+            <h3 class="dish__name">Mashed Kenkey</h3>
+            <p class="dish__desc">Milk, sugar &amp; roasted groundnuts.</p>
+            <p class="dish__foot"><span class="dish__price">GH&#8373;25</span><a class="dish__order" data-wa="Hi Betty! Is the Mashed Kenkey (GH₵25) available today? I&#x27;d like to order." href="#">Order</a></p>
+          </div>
+        </li>
+      </ul>
+    </div></div></div>
+  </section>
+
+  <!-- ---------- ASK BETTY ---------- -->
+  <section class="page page--ask" id="ask" data-title="What's cooking today">
+    <div class="page__scroll"><div class="page__inner"><div class="wrap ask">
+      <p class="eyebrow eyebrow--dark">What&rsquo;s on today?</p>
+      <h2>Not every dish, every day.</h2>
+      <p class="ask__lead">Betty cooks a different line-up through the week. Send a quick message and she&rsquo;ll tell you exactly what&rsquo;s fresh today &mdash; and you can order right there.</p>
+      <p class="ask__cta"><a class="btn btn--dark" data-wa="Hi Betty! What's on the menu today?" href="#"><svg class="icon"><use href="#i-chat"/></svg>Ask what&rsquo;s cooking today</a></p>
+      <p class="ask__alt" data-requires="tiktok">She also posts the daily menu on <a data-social-link="tiktok" href="#" target="_blank" rel="noopener">TikTok</a>.</p>
+      <ol class="mini-steps">
+        <li><span>1</span>Message us on WhatsApp</li>
+        <li><span>2</span>Pick your plate</li>
+        <li><span>3</span>Pickup or delivery</li>
+      </ol>
+    </div></div></div>
+  </section>
+
+  <!-- ---------- FIND US ---------- -->
+  <section class="page page--visit" id="visit" data-title="Find us">
+    <div class="page__scroll"><div class="page__inner"><div class="wrap visit">
+      <p class="eyebrow">Find us</p>
+      <h2>Come by, call, or message.</h2>
+      <div class="visit__grid">
+        <div class="visit__card">
+          <svg class="icon icon--lg"><use href="#i-pin"/></svg>
+          <h3>Where</h3>
+          <p data-address>Accra, Ghana</p>
+          <p class="muted">Pickup &amp; delivery available</p>
+        </div>
+        <div class="visit__card">
+          <svg class="icon icon--lg"><use href="#i-phone"/></svg>
+          <h3>Call / WhatsApp</h3>
+          <p><a data-phone href="#">&nbsp;</a></p>
+          <p class="muted">Pre-order before the day you want it</p>
+        </div>
+        <div class="visit__card">
+          <svg class="icon icon--lg"><use href="#i-chat"/></svg>
+          <h3>Order now</h3>
+          <p><a class="btn btn--primary btn--sm" data-wa="Hi Betty! What's on the menu today?" href="#">Chat on WhatsApp</a></p>
+          <ul class="socials">
+            <li><a data-social="instagram" href="#" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a data-social="tiktok" href="#" target="_blank" rel="noopener">TikTok</a></li>
+            <li><a data-social="facebook" href="#" target="_blank" rel="noopener">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="page-foot"><span class="page-foot__brand">YumYard</span> by Betty &middot; &ldquo;Taste the comfort of home.&rdquo; &middot; &copy; <span id="year"></span></p>
+    </div></div></div>
+  </section>
+
+</main>
+
+<!-- Page controls (built by book.js; only shown when the page-turn effect is on) -->
+<nav class="book-nav" id="book-nav" aria-label="Pages"></nav>
+<p class="sr-only" id="book-live" aria-live="polite"></p>
+
+<script src="script.js"></script>
+<script src="book.js"></script>
+</body>
+</html>
